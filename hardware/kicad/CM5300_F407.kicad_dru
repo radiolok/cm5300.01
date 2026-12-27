@@ -1,0 +1,4 @@
+(version 1)
+(rule "STM32 pads, 0.5 mm pitch"
+ (condition "A.Type == 'Pad' && A.Reference == 'U12'")
+ (constraint clearance (min 0.2mm)))

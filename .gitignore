@@ -1,0 +1,30 @@
+# KiCad local state
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+_autosave-*
+~*
+*.lck
+fp-info-cache
+# Local builds
+/build/
+**/Debug/
+**/Release/
+**/cmake-build-*/
+*.o
+*.elf
+*.map
+*.class
+*.obj
+*.pdb
+*.ko
+__pycache__/
+*.pyc
+.venv/
+.env
+.vs/
+.idea/
+.metadata/
+.DS_Store
+Thumbs.db

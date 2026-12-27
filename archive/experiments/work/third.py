@@ -1,0 +1,21 @@
+from pathlib import Path
+s=Path('work/E.java').read_text().replace('class E','class Tri').replace('N=S*2','N=S*3')
+s=s.replace('if(layer!=1)block(tr,a,n);if(layer!=0)block(tr,a+S,n);','if(layer==0||layer==2)block(tr,a,n);if(layer==1||layer==2)block(tr,a+S,n);if(layer>=2)block(tr,a+2*S,n);')
+s=s.replace('a/S,1);','a/S==2?3:a/S,1);')
+s=s.replace('Math.abs(a-b)==S','Math.abs(a-b)>=S')
+s=s.replace('q==null?8:9','q==null?8:11').replace('j==8?(a<S?a+S:k):a+dirs[j]','j>=8?k+(j-8)*S:a+dirs[j]').replace('j==8&&','j>=8&&')
+s=s.replace('if(wide&&!cpu(b)',"""if(b>=2*S&&(wide||p.n.matches("USB_.*|D[MP]_J|OSC_.*|VCAP.*")||b%W<146||b%W>587||k/W<74||k/W>680))continue;
+ if(wide&&!cpu(b)""")
+s=s.replace('j==8?620:', 'j>=8?(b>=2*S?870:510):(b>=2*S?5:0)+')
+s=s.replace('for(int i=p.a;i<N;i+=S)','for(int i=p.a;i<2*S;i+=S)')
+s=s.replace('a==q.a||q.th&&k==q.a','a==q.a||q.th&&k==q.a&&a<2*S')
+s=s.replace('new int[]{aa>=0?aa:~aa,aa>=0?aa:(~aa)+S}','new int[]{aa>=0?aa:~aa,aa>=0?aa:(~aa)+S,aa>=0?aa:(~aa)+2*S}')
+s=s.replace('p.n.matches("USB_.*|D[MP]_J|OSC_.*|VCAP.*")','p.n.matches("USB_.*|D[MP]_J|OSC_.*|VCAP.*|VDDA")')
+s=s.replace('if(locked(j)&&!attempt','if(locked(j)&&!attempt')
+s=s.replace('it<480','it<240').replace('>1200000','>1750000')
+s=s.replace('if(b>=2*S&&(wide||p.n.matches("USB_.*|D[MP]_J|OSC_.*|VCAP.*|VDDA")','if(b>=2*S&&(limited').replace('int count=0;', 'boolean limited=locked(job);int count=0;')
+s=s.replace('int best=999;', 'int best=999;')
+s=s.replace("4.25:type==1?5.23+extra:6.42","4.1:type==1?5+extra:6").replace("4+extra:5.23","4+extra:5").replace("type==2&&d<39","type==2&&d<36")
+s=s.replace("it<240","it<360")
+Path('work/Tri.java').write_text(s)
+

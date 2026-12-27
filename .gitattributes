@@ -1,0 +1,13 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.kicad_sch text eol=lf
+*.kicad_pcb text eol=lf
+*.kicad_pro text eol=lf
+*.kicad_dru text eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
+*.glb binary
+*.step binary
+archive/** -text
