@@ -1,4 +1,4 @@
-"""Check the D5 harness, MCU pin map and optional KiCad ERC/DRC."""
+"""Check the adapter harness, MCU pin map and optional KiCad ERC/DRC."""
 import argparse
 import csv
 import json
@@ -66,4 +66,3 @@ if __name__ == "__main__":
     check_tables()
     if args.kicad:
         check_kicad(args.kicad)
-

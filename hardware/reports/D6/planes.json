@@ -1,0 +1,7332 @@
+{
+  "ok": true,
+  "reference_nets": [
+    "GND",
+    "+3V3",
+    "VBUS"
+  ],
+  "nets": [
+    {
+      "net": "/03  Входы данных и статусов/A0",
+      "segments": 4,
+      "sampled": 73,
+      "referenced": 73,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A1",
+      "segments": 3,
+      "sampled": 73,
+      "referenced": 73,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A10",
+      "segments": 5,
+      "sampled": 125,
+      "referenced": 125,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A11",
+      "segments": 9,
+      "sampled": 101,
+      "referenced": 86,
+      "coverage": 0.8515,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            41.916,
+            70.883
+          ],
+          "end": [
+            41.916,
+            70.634
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            40.625,
+            85.951
+          ],
+          "end": [
+            40.625,
+            86.421
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            41.695,
+            71.104
+          ],
+          "end": [
+            40.625,
+            85.334
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            41.257,
+            71.542
+          ],
+          "end": [
+            41.695,
+            71.104
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/03  Входы данных и статусов/A12",
+      "segments": 7,
+      "sampled": 101,
+      "referenced": 101,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A13",
+      "segments": 6,
+      "sampled": 92,
+      "referenced": 68,
+      "coverage": 0.7391,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            40.625,
+            80.874
+          ],
+          "end": [
+            40.625,
+            81.324
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            49.423,
+            71.698
+          ],
+          "end": [
+            48.994,
+            72.127
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            40.625,
+            80.874
+          ],
+          "end": [
+            41.073,
+            80.427
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            43.832,
+            77.289
+          ],
+          "end": [
+            44.549,
+            76.572
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            48.133,
+            72.988
+          ],
+          "end": [
+            48.994,
+            72.127
+          ],
+          "points": 7
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/03  Входы данных и статусов/A14",
+      "segments": 6,
+      "sampled": 91,
+      "referenced": 91,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A15",
+      "segments": 8,
+      "sampled": 99,
+      "referenced": 81,
+      "coverage": 0.8182,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            51.477,
+            64.73
+          ],
+          "end": [
+            51.707,
+            64.73
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            51.102,
+            64.714
+          ],
+          "end": [
+            51.477,
+            64.73
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            51.102,
+            66.948
+          ],
+          "end": [
+            50.673,
+            67.378
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            51.102,
+            64.714
+          ],
+          "end": [
+            51.102,
+            65.323
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            51.102,
+            66.339
+          ],
+          "end": [
+            51.102,
+            66.948
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/03  Входы данных и статусов/A2",
+      "segments": 6,
+      "sampled": 75,
+      "referenced": 60,
+      "coverage": 0.8,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            41.357,
+            51.793
+          ],
+          "end": [
+            41.686,
+            51.463
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            51.609,
+            47.375
+          ],
+          "end": [
+            50.397,
+            47.375
+          ],
+          "points": 8
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            42.124,
+            51.025
+          ],
+          "end": [
+            41.686,
+            51.463
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/03  Входы данных и статусов/A3",
+      "segments": 4,
+      "sampled": 74,
+      "referenced": 59,
+      "coverage": 0.7973,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            51.609,
+            44.875
+          ],
+          "end": [
+            41.428,
+            49.447
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            42.174,
+            48.701
+          ],
+          "end": [
+            50.4,
+            44.875
+          ],
+          "points": 8
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/03  Входы данных и статусов/A4",
+      "segments": 7,
+      "sampled": 45,
+      "referenced": 45,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A5",
+      "segments": 2,
+      "sampled": 15,
+      "referenced": 15,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A6",
+      "segments": 7,
+      "sampled": 61,
+      "referenced": 61,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A7",
+      "segments": 6,
+      "sampled": 79,
+      "referenced": 79,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A8",
+      "segments": 3,
+      "sampled": 21,
+      "referenced": 21,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/03  Входы данных и статусов/A9",
+      "segments": 4,
+      "sampled": 22,
+      "referenced": 22,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/05  Блокировки команд/F0",
+      "segments": 6,
+      "sampled": 41,
+      "referenced": 41,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/05  Блокировки команд/NF",
+      "segments": 7,
+      "sampled": 81,
+      "referenced": 81,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/05  Блокировки команд/NR",
+      "segments": 8,
+      "sampled": 72,
+      "referenced": 33,
+      "coverage": 0.4583,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.198,
+            87.454
+          ],
+          "end": [
+            59.768,
+            87.024
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            63.583,
+            92.755
+          ],
+          "end": [
+            63.583,
+            92.114
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            63.583,
+            90.839
+          ],
+          "end": [
+            63.583,
+            90.839
+          ],
+          "points": 31
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/05  Блокировки команд/R0",
+      "segments": 17,
+      "sampled": 173,
+      "referenced": 120,
+      "coverage": 0.6936,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.299,
+            90.527
+          ],
+          "end": [
+            57.299,
+            90.527
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.692,
+            90.527
+          ],
+          "end": [
+            57.783,
+            90.436
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            82.24,
+            79.511
+          ],
+          "end": [
+            82.567,
+            79.184
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.299,
+            90.527
+          ],
+          "end": [
+            81.787,
+            79.964
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            80.711,
+            80.417
+          ],
+          "end": [
+            79.672,
+            80.417
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            70.199,
+            86.41
+          ],
+          "end": [
+            68.375,
+            86.41
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            66.956,
+            86.41
+          ],
+          "end": [
+            76.081,
+            82.15
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            77.785,
+            80.851
+          ],
+          "end": [
+            57.783,
+            90.436
+          ],
+          "points": 13
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            57.783,
+            89.923
+          ],
+          "end": [
+            65.915,
+            86.843
+          ],
+          "points": 5
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/05  Блокировки команд/WA",
+      "segments": 1,
+      "sampled": 26,
+      "referenced": 26,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/DF",
+      "segments": 7,
+      "sampled": 43,
+      "referenced": 43,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/DLOC",
+      "segments": 9,
+      "sampled": 103,
+      "referenced": 83,
+      "coverage": 0.8058,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            42.9,
+            108.409
+          ],
+          "end": [
+            51.169,
+            96.638
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            42.9,
+            107.875
+          ],
+          "end": [
+            43.325,
+            107.45
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            50.987,
+            99.161
+          ],
+          "end": [
+            50.987,
+            98.326
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            50.987,
+            97.7
+          ],
+          "end": [
+            50.987,
+            97.073
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/06  Управление приводом/DR",
+      "segments": 7,
+      "sampled": 29,
+      "referenced": 29,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/DREAD",
+      "segments": 7,
+      "sampled": 81,
+      "referenced": 81,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/DSEL",
+      "segments": 8,
+      "sampled": 91,
+      "referenced": 77,
+      "coverage": 0.8462,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            44.024,
+            105.297
+          ],
+          "end": [
+            44.024,
+            105.912
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            44.657,
+            101.688
+          ],
+          "end": [
+            44.971,
+            102.002
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            44.34,
+            104.981
+          ],
+          "end": [
+            44.971,
+            102.642
+          ],
+          "points": 7
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/06  Управление приводом/DW",
+      "segments": 3,
+      "sampled": 15,
+      "referenced": 15,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/G1",
+      "segments": 4,
+      "sampled": 25,
+      "referenced": 25,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/G19",
+      "segments": 4,
+      "sampled": 25,
+      "referenced": 25,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/G2",
+      "segments": 4,
+      "sampled": 25,
+      "referenced": 25,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/G3",
+      "segments": 4,
+      "sampled": 25,
+      "referenced": 25,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/G4",
+      "segments": 4,
+      "sampled": 25,
+      "referenced": 25,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/06  Управление приводом/G5",
+      "segments": 2,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/07  Параллельная запись/G6",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G10",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G11",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G12",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G13",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G14",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G15",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G16",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G17",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G18",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G7",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G8",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/08  Ключи записи/G9",
+      "segments": 4,
+      "sampled": 28,
+      "referenced": 28,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/10  Условия записи/MEDIA_OK",
+      "segments": 4,
+      "sampled": 74,
+      "referenced": 48,
+      "coverage": 0.6486,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            55.596,
+            74.0
+          ],
+          "end": [
+            56.197,
+            74.0
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            66.643,
+            71.5
+          ],
+          "end": [
+            66.0,
+            71.5
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            60.528,
+            71.5
+          ],
+          "end": [
+            61.541,
+            71.5
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            65.392,
+            71.5
+          ],
+          "end": [
+            56.037,
+            73.559
+          ],
+          "points": 8
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            57.213,
+            72.382
+          ],
+          "end": [
+            57.654,
+            71.941
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "/10  Условия записи/ONLINE",
+      "segments": 10,
+      "sampled": 101,
+      "referenced": 101,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "/10  Условия записи/STATE_OK",
+      "segments": 1,
+      "sampled": 26,
+      "referenced": 26,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "ADR0",
+      "segments": 2,
+      "sampled": 67,
+      "referenced": 55,
+      "coverage": 0.8209,
+      "gap_runs": [
+        {
+          "layer": "B.Cu",
+          "start": [
+            29.0,
+            110.0
+          ],
+          "end": [
+            29.0,
+            111.019
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            32.286,
+            120.826
+          ],
+          "end": [
+            33.0,
+            121.54
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "ADR1",
+      "segments": 4,
+      "sampled": 90,
+      "referenced": 77,
+      "coverage": 0.8556,
+      "gap_runs": [
+        {
+          "layer": "B.Cu",
+          "start": [
+            36.521,
+            120.771
+          ],
+          "end": [
+            37.25,
+            121.5
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            29.0,
+            107.688
+          ],
+          "end": [
+            29.566,
+            108.254
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            29.0,
+            107.5
+          ],
+          "end": [
+            29.0,
+            107.688
+          ],
+          "points": 2
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "ADR2",
+      "segments": 4,
+      "sampled": 111,
+      "referenced": 98,
+      "coverage": 0.8829,
+      "gap_runs": [
+        {
+          "layer": "B.Cu",
+          "start": [
+            29.0,
+            104.875
+          ],
+          "end": [
+            29.0,
+            105.625
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            29.0,
+            105.625
+          ],
+          "end": [
+            29.283,
+            105.908
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            40.771,
+            120.771
+          ],
+          "end": [
+            41.5,
+            121.5
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "ADR3",
+      "segments": 4,
+      "sampled": 133,
+      "referenced": 120,
+      "coverage": 0.9023,
+      "gap_runs": [
+        {
+          "layer": "B.Cu",
+          "start": [
+            29.0,
+            102.375
+          ],
+          "end": [
+            29.283,
+            103.308
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            45.026,
+            120.776
+          ],
+          "end": [
+            45.75,
+            121.5
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "ALLOW",
+      "segments": 15,
+      "sampled": 142,
+      "referenced": 128,
+      "coverage": 0.9014,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            58.125,
+            114.0
+          ],
+          "end": [
+            58.125,
+            113.8
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.875,
+            114.25
+          ],
+          "end": [
+            58.125,
+            114.0
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            57.875,
+            114.25
+          ],
+          "end": [
+            57.875,
+            114.888
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            57.771,
+            118.771
+          ],
+          "end": [
+            58.5,
+            119.5
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "ARM",
+      "segments": 12,
+      "sampled": 131,
+      "referenced": 80,
+      "coverage": 0.6107,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            88.032,
+            76.36
+          ],
+          "end": [
+            88.349,
+            76.676
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            73.898,
+            74.194
+          ],
+          "end": [
+            74.164,
+            74.46
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            90.758,
+            74.742
+          ],
+          "end": [
+            91.5,
+            74.0
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            73.898,
+            73.987
+          ],
+          "end": [
+            73.898,
+            74.194
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            74.164,
+            74.46
+          ],
+          "end": [
+            74.603,
+            74.899
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            75.918,
+            76.214
+          ],
+          "end": [
+            76.672,
+            76.36
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            79.106,
+            76.36
+          ],
+          "end": [
+            82.149,
+            76.36
+          ],
+          "points": 16
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            83.772,
+            76.36
+          ],
+          "end": [
+            84.584,
+            76.36
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            86.815,
+            76.36
+          ],
+          "end": [
+            88.032,
+            76.36
+          ],
+          "points": 7
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "BOOT0",
+      "segments": 5,
+      "sampled": 45,
+      "referenced": 45,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "BOOT1",
+      "segments": 8,
+      "sampled": 80,
+      "referenced": 52,
+      "coverage": 0.65,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            86.0,
+            58.484
+          ],
+          "end": [
+            86.0,
+            58.484
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.332,
+            62.233
+          ],
+          "end": [
+            75.962,
+            62.233
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            85.578,
+            58.906
+          ],
+          "end": [
+            86.0,
+            58.484
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            82.534,
+            58.906
+          ],
+          "end": [
+            76.396,
+            61.799
+          ],
+          "points": 20
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "BOT",
+      "segments": 6,
+      "sampled": 58,
+      "referenced": 52,
+      "coverage": 0.8966,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            79.5
+          ],
+          "end": [
+            30.062,
+            79.5
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "CX",
+      "segments": 3,
+      "sampled": 31,
+      "referenced": 31,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D0",
+      "segments": 3,
+      "sampled": 72,
+      "referenced": 72,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D1",
+      "segments": 9,
+      "sampled": 89,
+      "referenced": 89,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D10",
+      "segments": 9,
+      "sampled": 95,
+      "referenced": 95,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D11",
+      "segments": 3,
+      "sampled": 44,
+      "referenced": 44,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D2",
+      "segments": 7,
+      "sampled": 91,
+      "referenced": 91,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D3",
+      "segments": 3,
+      "sampled": 96,
+      "referenced": 96,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D4",
+      "segments": 5,
+      "sampled": 97,
+      "referenced": 97,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D5",
+      "segments": 8,
+      "sampled": 96,
+      "referenced": 96,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D6",
+      "segments": 6,
+      "sampled": 88,
+      "referenced": 88,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D7",
+      "segments": 7,
+      "sampled": 97,
+      "referenced": 79,
+      "coverage": 0.8144,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            118.0,
+            99.585
+          ],
+          "end": [
+            118.0,
+            100.015
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            106.996,
+            93.244
+          ],
+          "end": [
+            106.471,
+            93.125
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            117.983,
+            99.568
+          ],
+          "end": [
+            107.629,
+            93.244
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            117.338,
+            99.568
+          ],
+          "end": [
+            117.983,
+            99.568
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "D8",
+      "segments": 3,
+      "sampled": 46,
+      "referenced": 46,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "D9",
+      "segments": 3,
+      "sampled": 41,
+      "referenced": 41,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "DM_J",
+      "segments": 5,
+      "sampled": 91,
+      "referenced": 85,
+      "coverage": 0.9341,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            105.0,
+            54.5
+          ],
+          "end": [
+            106.0,
+            54.5
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "DP_J",
+      "segments": 8,
+      "sampled": 108,
+      "referenced": 100,
+      "coverage": 0.9259,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            107.375,
+            53.875
+          ],
+          "end": [
+            108.0,
+            54.5
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            105.75,
+            53.25
+          ],
+          "end": [
+            106.15,
+            53.25
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "EOT",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            77.0
+          ],
+          "end": [
+            30.062,
+            77.0
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "FAST",
+      "segments": 6,
+      "sampled": 58,
+      "referenced": 52,
+      "coverage": 0.8966,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            82.0
+          ],
+          "end": [
+            30.062,
+            82.0
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "FWD",
+      "segments": 37,
+      "sampled": 385,
+      "referenced": 361,
+      "coverage": 0.9377,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.428,
+            80.394
+          ],
+          "end": [
+            58.046,
+            80.394
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.516,
+            58.044
+          ],
+          "end": [
+            75.947,
+            57.613
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.428,
+            80.394
+          ],
+          "end": [
+            57.428,
+            80.394
+          ],
+          "points": 1
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.046,
+            80.394
+          ],
+          "end": [
+            58.491,
+            79.949
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            74.085,
+            59.475
+          ],
+          "end": [
+            75.516,
+            58.044
+          ],
+          "points": 11
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "GOF",
+      "segments": 22,
+      "sampled": 245,
+      "referenced": 209,
+      "coverage": 0.8531,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            80.15,
+            74.698
+          ],
+          "end": [
+            80.15,
+            74.939
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            59.7,
+            92.957
+          ],
+          "end": [
+            59.7,
+            92.843
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.977,
+            100.966
+          ],
+          "end": [
+            51.327,
+            100.616
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.955,
+            74.503
+          ],
+          "end": [
+            80.15,
+            74.698
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            59.41,
+            93.247
+          ],
+          "end": [
+            59.7,
+            92.957
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            54.983,
+            96.486
+          ],
+          "end": [
+            55.419,
+            96.05
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            54.983,
+            96.959
+          ],
+          "end": [
+            51.406,
+            100.536
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            51.835,
+            100.107
+          ],
+          "end": [
+            52.265,
+            99.678
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            54.84,
+            97.102
+          ],
+          "end": [
+            54.983,
+            96.959
+          ],
+          "points": 2
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            80.15,
+            74.939
+          ],
+          "end": [
+            80.15,
+            75.421
+          ],
+          "points": 3
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            60.132,
+            92.411
+          ],
+          "end": [
+            59.7,
+            92.843
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "GOR",
+      "segments": 12,
+      "sampled": 263,
+      "referenced": 247,
+      "coverage": 0.9392,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.14,
+            97.91
+          ],
+          "end": [
+            50.741,
+            97.91
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            81.401,
+            75.502
+          ],
+          "end": [
+            81.85,
+            75.951
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            50.14,
+            97.91
+          ],
+          "end": [
+            50.576,
+            98.346
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            80.974,
+            75.929
+          ],
+          "end": [
+            81.401,
+            75.502
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "HEART",
+      "segments": 16,
+      "sampled": 268,
+      "referenced": 250,
+      "coverage": 0.9328,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            78.729,
+            46.708
+          ],
+          "end": [
+            79.0,
+            46.436
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            52.292,
+            74.111
+          ],
+          "end": [
+            52.627,
+            73.776
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.0,
+            46.436
+          ],
+          "end": [
+            79.0,
+            46.224
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.0,
+            46.436
+          ],
+          "end": [
+            79.0,
+            46.436
+          ],
+          "points": 2
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            78.275,
+            47.161
+          ],
+          "end": [
+            52.627,
+            73.171
+          ],
+          "points": 8
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            68.916,
+            48.767
+          ],
+          "end": [
+            68.916,
+            48.767
+          ],
+          "points": 1
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN0",
+      "segments": 6,
+      "sampled": 161,
+      "referenced": 135,
+      "coverage": 0.8385,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            69.414,
+            50.185
+          ],
+          "end": [
+            48.595,
+            51.125
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            69.103,
+            50.495
+          ],
+          "end": [
+            68.501,
+            50.495
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            65.891,
+            50.495
+          ],
+          "end": [
+            64.887,
+            50.495
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            52.842,
+            50.495
+          ],
+          "end": [
+            51.838,
+            50.495
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            49.515,
+            50.81
+          ],
+          "end": [
+            49.2,
+            51.125
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN1",
+      "segments": 10,
+      "sampled": 176,
+      "referenced": 160,
+      "coverage": 0.9091,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            42.267,
+            48.179
+          ],
+          "end": [
+            42.267,
+            48.179
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.593,
+            43.32
+          ],
+          "end": [
+            61.202,
+            43.32
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            42.046,
+            47.958
+          ],
+          "end": [
+            42.267,
+            48.179
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            41.748,
+            47.958
+          ],
+          "end": [
+            42.046,
+            47.958
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            41.748,
+            47.958
+          ],
+          "end": [
+            42.179,
+            47.526
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            60.263,
+            42.99
+          ],
+          "end": [
+            60.593,
+            43.32
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN10",
+      "segments": 15,
+      "sampled": 165,
+      "referenced": 123,
+      "coverage": 0.7455,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            68.723,
+            54.0
+          ],
+          "end": [
+            68.721,
+            54.0
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            53.958,
+            69.021
+          ],
+          "end": [
+            54.688,
+            69.75
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            53.658,
+            69.025
+          ],
+          "end": [
+            68.723,
+            54.0
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            68.721,
+            54.0
+          ],
+          "end": [
+            68.272,
+            54.0
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            56.109,
+            66.066
+          ],
+          "end": [
+            56.824,
+            65.352
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            59.967,
+            62.208
+          ],
+          "end": [
+            60.682,
+            61.494
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            68.439,
+            54.157
+          ],
+          "end": [
+            68.88,
+            54.157
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            65.971,
+            55.301
+          ],
+          "end": [
+            66.686,
+            54.586
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            54.109,
+            69.477
+          ],
+          "end": [
+            54.109,
+            68.872
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN11",
+      "segments": 15,
+      "sampled": 157,
+      "referenced": 122,
+      "coverage": 0.7771,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            54.967,
+            71.5
+          ],
+          "end": [
+            55.18,
+            71.5
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            55.18,
+            71.5
+          ],
+          "end": [
+            55.805,
+            72.125
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            62.365,
+            60.982
+          ],
+          "end": [
+            62.365,
+            60.518
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            55.603,
+            71.923
+          ],
+          "end": [
+            55.768,
+            72.088
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            55.603,
+            71.934
+          ],
+          "end": [
+            55.603,
+            71.923
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            55.41,
+            71.741
+          ],
+          "end": [
+            55.41,
+            71.141
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            56.12,
+            67.228
+          ],
+          "end": [
+            56.829,
+            66.518
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            61.229,
+            62.118
+          ],
+          "end": [
+            62.365,
+            60.982
+          ],
+          "points": 9
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN12",
+      "segments": 21,
+      "sampled": 236,
+      "referenced": 143,
+      "coverage": 0.6059,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            69.219,
+            57.562
+          ],
+          "end": [
+            68.878,
+            57.903
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            54.708,
+            74.442
+          ],
+          "end": [
+            54.552,
+            74.285
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            44.382,
+            71.5
+          ],
+          "end": [
+            54.552,
+            73.876
+          ],
+          "points": 8
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            68.776,
+            55.0
+          ],
+          "end": [
+            68.776,
+            55.0
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            44.785,
+            71.5
+          ],
+          "end": [
+            44.983,
+            71.302
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            54.552,
+            73.876
+          ],
+          "end": [
+            54.98,
+            73.448
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            56.692,
+            71.736
+          ],
+          "end": [
+            57.12,
+            71.308
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            59.688,
+            68.74
+          ],
+          "end": [
+            60.401,
+            68.027
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            68.727,
+            57.9
+          ],
+          "end": [
+            68.725,
+            57.903
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            66.005,
+            63.461
+          ],
+          "end": [
+            45.6,
+            71.302
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            46.423,
+            71.302
+          ],
+          "end": [
+            50.126,
+            71.302
+          ],
+          "points": 19
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            68.727,
+            61.362
+          ],
+          "end": [
+            68.727,
+            60.954
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            68.727,
+            58.511
+          ],
+          "end": [
+            68.727,
+            61.362
+          ],
+          "points": 19
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            52.263,
+            71.588
+          ],
+          "end": [
+            52.978,
+            72.303
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            54.123,
+            73.447
+          ],
+          "end": [
+            54.552,
+            73.876
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN13",
+      "segments": 19,
+      "sampled": 261,
+      "referenced": 225,
+      "coverage": 0.8621,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            64.023,
+            74.849
+          ],
+          "end": [
+            64.447,
+            74.425
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            65.92,
+            62.636
+          ],
+          "end": [
+            66.364,
+            63.079
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            65.92,
+            56.089
+          ],
+          "end": [
+            65.92,
+            56.562
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            46.636,
+            68.875
+          ],
+          "end": [
+            47.248,
+            68.875
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            65.92,
+            56.562
+          ],
+          "end": [
+            65.92,
+            57.17
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            65.92,
+            61.421
+          ],
+          "end": [
+            65.92,
+            62.636
+          ],
+          "points": 7
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            47.248,
+            68.875
+          ],
+          "end": [
+            47.688,
+            69.315
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            63.485,
+            74.92
+          ],
+          "end": [
+            64.023,
+            74.849
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN14",
+      "segments": 17,
+      "sampled": 194,
+      "referenced": 156,
+      "coverage": 0.8041,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            41.822,
+            65.829
+          ],
+          "end": [
+            42.143,
+            66.151
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            42.143,
+            66.151
+          ],
+          "end": [
+            42.143,
+            66.375
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            66.823,
+            62.098
+          ],
+          "end": [
+            67.466,
+            62.098
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            42.143,
+            66.375
+          ],
+          "end": [
+            42.143,
+            66.375
+          ],
+          "points": 1
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            41.822,
+            65.829
+          ],
+          "end": [
+            42.258,
+            65.393
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.031,
+            62.079
+          ],
+          "end": [
+            58.3,
+            61.81
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            46.351,
+            63.939
+          ],
+          "end": [
+            46.96,
+            63.939
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            53.295,
+            62.079
+          ],
+          "end": [
+            54.324,
+            62.079
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            57.825,
+            62.079
+          ],
+          "end": [
+            58.913,
+            61.81
+          ],
+          "points": 11
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            66.263,
+            61.81
+          ],
+          "end": [
+            66.263,
+            61.81
+          ],
+          "points": 1
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN15",
+      "segments": 17,
+      "sampled": 265,
+      "referenced": 245,
+      "coverage": 0.9245,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            64.998,
+            75.25
+          ],
+          "end": [
+            64.673,
+            75.675
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            46.08,
+            68.042
+          ],
+          "end": [
+            46.08,
+            67.425
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            64.789,
+            75.25
+          ],
+          "end": [
+            64.365,
+            75.675
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            64.673,
+            75.675
+          ],
+          "end": [
+            64.03,
+            75.675
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            46.08,
+            68.671
+          ],
+          "end": [
+            46.08,
+            68.042
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN2",
+      "segments": 14,
+      "sampled": 178,
+      "referenced": 146,
+      "coverage": 0.8202,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            66.035,
+            46.445
+          ],
+          "end": [
+            41.955,
+            46.583
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            66.035,
+            46.445
+          ],
+          "end": [
+            66.405,
+            46.815
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            65.876,
+            46.445
+          ],
+          "end": [
+            66.035,
+            46.445
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            55.864,
+            46.445
+          ],
+          "end": [
+            56.865,
+            46.445
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            63.072,
+            46.445
+          ],
+          "end": [
+            64.074,
+            46.445
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            65.275,
+            46.445
+          ],
+          "end": [
+            65.876,
+            46.445
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            41.63,
+            46.907
+          ],
+          "end": [
+            41.206,
+            47.332
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN3",
+      "segments": 11,
+      "sampled": 180,
+      "referenced": 164,
+      "coverage": 0.9111,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            42.077,
+            43.945
+          ],
+          "end": [
+            42.51,
+            43.945
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            68.725,
+            47.019
+          ],
+          "end": [
+            68.405,
+            47.34
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            41.976,
+            44.046
+          ],
+          "end": [
+            42.077,
+            43.945
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            68.297,
+            46.591
+          ],
+          "end": [
+            68.725,
+            47.019
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            41.976,
+            44.046
+          ],
+          "end": [
+            42.583,
+            44.046
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN4",
+      "segments": 11,
+      "sampled": 112,
+      "referenced": 85,
+      "coverage": 0.7589,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            53.641,
+            43.5
+          ],
+          "end": [
+            68.64,
+            48.0
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            62.176,
+            45.618
+          ],
+          "end": [
+            63.189,
+            45.618
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            68.815,
+            48.001
+          ],
+          "end": [
+            69.274,
+            48.001
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            54.25,
+            43.5
+          ],
+          "end": [
+            54.878,
+            43.5
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.59,
+            43.651
+          ],
+          "end": [
+            59.044,
+            44.105
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN5",
+      "segments": 9,
+      "sampled": 95,
+      "referenced": 76,
+      "coverage": 0.8,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            65.622,
+            48.5
+          ],
+          "end": [
+            65.622,
+            48.5
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.677,
+            44.169
+          ],
+          "end": [
+            61.292,
+            44.169
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            65.622,
+            48.5
+          ],
+          "end": [
+            66.06,
+            48.5
+          ],
+          "points": 3
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            61.292,
+            44.169
+          ],
+          "end": [
+            61.725,
+            44.602
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            65.189,
+            48.067
+          ],
+          "end": [
+            61.292,
+            44.169
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN6",
+      "segments": 15,
+      "sampled": 109,
+      "referenced": 108,
+      "coverage": 0.9908,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            64.775,
+            48.181
+          ],
+          "end": [
+            64.775,
+            48.181
+          ],
+          "points": 1
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN7",
+      "segments": 14,
+      "sampled": 154,
+      "referenced": 100,
+      "coverage": 0.6494,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            53.771,
+            51.125
+          ],
+          "end": [
+            54.0,
+            51.125
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            54.0,
+            51.125
+          ],
+          "end": [
+            54.225,
+            51.35
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            70.328,
+            52.192
+          ],
+          "end": [
+            70.328,
+            52.821
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            63.557,
+            51.753
+          ],
+          "end": [
+            54.809,
+            51.174
+          ],
+          "points": 27
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            66.235,
+            52.332
+          ],
+          "end": [
+            69.485,
+            51.349
+          ],
+          "points": 19
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN8",
+      "segments": 15,
+      "sampled": 169,
+      "referenced": 151,
+      "coverage": 0.8935,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            59.298,
+            59.387
+          ],
+          "end": [
+            59.905,
+            59.387
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.5,
+            59.157
+          ],
+          "end": [
+            75.5,
+            59.576
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.55,
+            59.106
+          ],
+          "end": [
+            75.5,
+            59.157
+          ],
+          "points": 2
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            74.902,
+            59.106
+          ],
+          "end": [
+            75.55,
+            59.106
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            68.842,
+            54.982
+          ],
+          "end": [
+            68.842,
+            54.982
+          ],
+          "points": 1
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            59.905,
+            59.387
+          ],
+          "end": [
+            60.331,
+            58.961
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "IN9",
+      "segments": 16,
+      "sampled": 229,
+      "referenced": 159,
+      "coverage": 0.6943,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.051,
+            63.11
+          ],
+          "end": [
+            50.051,
+            63.755
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            71.11,
+            53.174
+          ],
+          "end": [
+            71.71,
+            53.174
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.41,
+            58.0
+          ],
+          "end": [
+            50.051,
+            62.501
+          ],
+          "points": 39
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            57.405,
+            58.0
+          ],
+          "end": [
+            65.658,
+            53.174
+          ],
+          "points": 19
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            70.504,
+            53.174
+          ],
+          "end": [
+            71.11,
+            53.174
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "ISV",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            63.0
+          ],
+          "end": [
+            30.011,
+            63.0
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "ISZ",
+      "segments": 6,
+      "sampled": 82,
+      "referenced": 74,
+      "coverage": 0.9024,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            76.89,
+            117.697
+          ],
+          "end": [
+            76.89,
+            117.283
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.62,
+            120.0
+          ],
+          "end": [
+            76.255,
+            119.365
+          ],
+          "points": 5
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "LOCAL",
+      "segments": 2,
+      "sampled": 58,
+      "referenced": 52,
+      "coverage": 0.8966,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.712,
+            100.587
+          ],
+          "end": [
+            29.0,
+            99.875
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "LOC_REQ",
+      "segments": 26,
+      "sampled": 354,
+      "referenced": 335,
+      "coverage": 0.9463,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.221,
+            68.477
+          ],
+          "end": [
+            57.673,
+            68.929
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.486,
+            68.029
+          ],
+          "end": [
+            57.793,
+            68.336
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            70.862,
+            59.267
+          ],
+          "end": [
+            71.464,
+            59.267
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            70.437,
+            59.692
+          ],
+          "end": [
+            70.862,
+            59.267
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            57.793,
+            68.336
+          ],
+          "end": [
+            58.424,
+            68.336
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "NW",
+      "segments": 23,
+      "sampled": 230,
+      "referenced": 148,
+      "coverage": 0.6435,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            59.183,
+            89.121
+          ],
+          "end": [
+            59.478,
+            89.416
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            82.499,
+            77.5
+          ],
+          "end": [
+            81.898,
+            77.5
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            58.183,
+            97.5
+          ],
+          "end": [
+            75.016,
+            80.504
+          ],
+          "points": 13
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            81.898,
+            77.5
+          ],
+          "end": [
+            78.866,
+            77.5
+          ],
+          "points": 16
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            71.729,
+            83.157
+          ],
+          "end": [
+            71.287,
+            83.6
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.475,
+            95.289
+          ],
+          "end": [
+            59.478,
+            90.047
+          ],
+          "points": 12
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            78.866,
+            77.5
+          ],
+          "end": [
+            75.862,
+            80.504
+          ],
+          "points": 22
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            71.287,
+            83.985
+          ],
+          "end": [
+            71.142,
+            84.129
+          ],
+          "points": 2
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            59.917,
+            89.134
+          ],
+          "end": [
+            59.478,
+            89.573
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            71.287,
+            83.6
+          ],
+          "end": [
+            71.287,
+            83.985
+          ],
+          "points": 2
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "OFF",
+      "segments": 14,
+      "sampled": 174,
+      "referenced": 139,
+      "coverage": 0.7989,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            52.625,
+            104.242
+          ],
+          "end": [
+            53.057,
+            104.675
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            52.625,
+            104.242
+          ],
+          "end": [
+            52.625,
+            104.242
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            63.222,
+            89.311
+          ],
+          "end": [
+            63.559,
+            89.647
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            59.8,
+            97.628
+          ],
+          "end": [
+            60.233,
+            97.195
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            53.057,
+            104.675
+          ],
+          "end": [
+            53.487,
+            104.245
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            56.637,
+            101.095
+          ],
+          "end": [
+            57.353,
+            100.379
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            64.415,
+            91.549
+          ],
+          "end": [
+            63.559,
+            89.647
+          ],
+          "points": 13
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "OK",
+      "segments": 7,
+      "sampled": 114,
+      "referenced": 98,
+      "coverage": 0.8596,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            61.519,
+            99.166
+          ],
+          "end": [
+            61.519,
+            99.166
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.174,
+            87.482
+          ],
+          "end": [
+            49.864,
+            87.172
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            61.073,
+            99.612
+          ],
+          "end": [
+            61.519,
+            99.166
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            61.073,
+            99.612
+          ],
+          "end": [
+            61.073,
+            98.997
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            50.599,
+            87.906
+          ],
+          "end": [
+            50.174,
+            87.482
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "OSC_IN",
+      "segments": 10,
+      "sampled": 74,
+      "referenced": 64,
+      "coverage": 0.8649,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.0,
+            49.0
+          ],
+          "end": [
+            60.945,
+            49.0
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.0,
+            49.0
+          ],
+          "end": [
+            59.429,
+            48.429
+          ],
+          "points": 5
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "OSC_OUT",
+      "segments": 6,
+      "sampled": 71,
+      "referenced": 60,
+      "coverage": 0.8451,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            59.292,
+            54.583
+          ],
+          "end": [
+            60.0,
+            53.875
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.0,
+            53.875
+          ],
+          "end": [
+            60.583,
+            53.292
+          ],
+          "points": 5
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "PERMIT",
+      "segments": 10,
+      "sampled": 70,
+      "referenced": 55,
+      "coverage": 0.7857,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.435,
+            77.187
+          ],
+          "end": [
+            74.796,
+            77.187
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            81.523,
+            73.969
+          ],
+          "end": [
+            80.697,
+            74.055
+          ],
+          "points": 7
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            75.868,
+            76.754
+          ],
+          "end": [
+            75.435,
+            77.187
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RC",
+      "segments": 9,
+      "sampled": 72,
+      "referenced": 72,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "RD0",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            57.875
+          ],
+          "end": [
+            30.011,
+            57.875
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RD1",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            55.375
+          ],
+          "end": [
+            30.011,
+            55.375
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RD2",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            52.875
+          ],
+          "end": [
+            30.011,
+            52.875
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RD3",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            50.25
+          ],
+          "end": [
+            30.011,
+            50.25
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RD4",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            47.75
+          ],
+          "end": [
+            30.011,
+            47.75
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RD5",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            45.25
+          ],
+          "end": [
+            30.011,
+            45.25
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RD6",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            42.625
+          ],
+          "end": [
+            30.011,
+            42.625
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RD7",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            40.125
+          ],
+          "end": [
+            30.011,
+            40.125
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RDP",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            60.5
+          ],
+          "end": [
+            30.011,
+            60.5
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "READ",
+      "segments": 20,
+      "sampled": 414,
+      "referenced": 381,
+      "coverage": 0.9203,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            43.521,
+            91.667
+          ],
+          "end": [
+            43.812,
+            91.375
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            59.426,
+            43.32
+          ],
+          "end": [
+            59.869,
+            42.877
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.5,
+            43.858
+          ],
+          "end": [
+            79.5,
+            44.508
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            65.616,
+            40.875
+          ],
+          "end": [
+            44.1,
+            91.375
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            66.246,
+            40.875
+          ],
+          "end": [
+            66.85,
+            40.875
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            79.074,
+            43.432
+          ],
+          "end": [
+            79.5,
+            43.858
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            58.998,
+            43.748
+          ],
+          "end": [
+            44.1,
+            90.768
+          ],
+          "points": 8
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "READY",
+      "segments": 6,
+      "sampled": 58,
+      "referenced": 52,
+      "coverage": 0.8966,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            87.125
+          ],
+          "end": [
+            30.062,
+            87.125
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "REMOTE",
+      "segments": 6,
+      "sampled": 58,
+      "referenced": 52,
+      "coverage": 0.8966,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            89.625
+          ],
+          "end": [
+            30.062,
+            89.625
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RESET_N",
+      "segments": 43,
+      "sampled": 555,
+      "referenced": 477,
+      "coverage": 0.8595,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            95.125,
+            29.0
+          ],
+          "end": [
+            94.396,
+            29.729
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            63.719,
+            39.518
+          ],
+          "end": [
+            64.163,
+            39.963
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.307,
+            78.488
+          ],
+          "end": [
+            50.824,
+            77.971
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            69.521,
+            52.222
+          ],
+          "end": [
+            69.521,
+            52.222
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.824,
+            77.971
+          ],
+          "end": [
+            50.695,
+            77.971
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.307,
+            78.488
+          ],
+          "end": [
+            50.307,
+            78.488
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            70.115,
+            50.951
+          ],
+          "end": [
+            70.561,
+            50.505
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            71.103,
+            58.242
+          ],
+          "end": [
+            71.103,
+            57.634
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            70.561,
+            50.505
+          ],
+          "end": [
+            70.561,
+            49.883
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            70.561,
+            48.433
+          ],
+          "end": [
+            70.561,
+            47.604
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            64.59,
+            40.389
+          ],
+          "end": [
+            51.32,
+            77.971
+          ],
+          "points": 8
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            54.82,
+            76.973
+          ],
+          "end": [
+            57.243,
+            74.55
+          ],
+          "points": 18
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.383,
+            73.409
+          ],
+          "end": [
+            59.639,
+            72.982
+          ],
+          "points": 9
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            71.561,
+            58.7
+          ],
+          "end": [
+            71.103,
+            58.242
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            59.639,
+            72.982
+          ],
+          "end": [
+            60.071,
+            72.55
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "REV",
+      "segments": 32,
+      "sampled": 360,
+      "referenced": 343,
+      "coverage": 0.9528,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            76.376,
+            56.042
+          ],
+          "end": [
+            76.802,
+            55.616
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            58.279,
+            82.997
+          ],
+          "end": [
+            58.65,
+            82.626
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            58.65,
+            82.626
+          ],
+          "end": [
+            58.65,
+            82.618
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.65,
+            82.618
+          ],
+          "end": [
+            59.08,
+            82.188
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            76.376,
+            56.643
+          ],
+          "end": [
+            76.376,
+            56.042
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "REW",
+      "segments": 31,
+      "sampled": 397,
+      "referenced": 326,
+      "coverage": 0.8212,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            57.958,
+            86.62
+          ],
+          "end": [
+            51.312,
+            94.715
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            55.989,
+            61.252
+          ],
+          "end": [
+            80.0,
+            46.389
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.773,
+            46.819
+          ],
+          "end": [
+            58.501,
+            86.924
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            56.088,
+            64.258
+          ],
+          "end": [
+            56.416,
+            64.586
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            50.87,
+            94.556
+          ],
+          "end": [
+            80.0,
+            46.592
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            50.87,
+            94.556
+          ],
+          "end": [
+            51.302,
+            94.124
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            53.894,
+            91.532
+          ],
+          "end": [
+            54.325,
+            91.1
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.069,
+            87.356
+          ],
+          "end": [
+            58.501,
+            86.924
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.501,
+            86.924
+          ],
+          "end": [
+            58.501,
+            86.315
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            59.251,
+            76.86
+          ],
+          "end": [
+            59.251,
+            73.958
+          ],
+          "points": 15
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            79.487,
+            47.219
+          ],
+          "end": [
+            79.773,
+            46.933
+          ],
+          "points": 3
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            56.469,
+            61.108
+          ],
+          "end": [
+            56.9,
+            60.677
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            79.773,
+            46.933
+          ],
+          "end": [
+            79.773,
+            46.819
+          ],
+          "points": 2
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            56.416,
+            65.199
+          ],
+          "end": [
+            58.826,
+            73.533
+          ],
+          "points": 8
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            70.419,
+            51.363
+          ],
+          "end": [
+            70.419,
+            51.363
+          ],
+          "points": 1
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "RUN",
+      "segments": 24,
+      "sampled": 235,
+      "referenced": 194,
+      "coverage": 0.8255,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            82.403,
+            75.0
+          ],
+          "end": [
+            82.403,
+            74.757
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.824,
+            96.25
+          ],
+          "end": [
+            60.824,
+            96.25
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.329,
+            86.394
+          ],
+          "end": [
+            60.777,
+            86.842
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            82.403,
+            74.757
+          ],
+          "end": [
+            82.152,
+            74.507
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            82.403,
+            75.0
+          ],
+          "end": [
+            82.403,
+            75.0
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.528,
+            95.681
+          ],
+          "end": [
+            60.528,
+            89.154
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            60.824,
+            95.978
+          ],
+          "end": [
+            60.824,
+            96.25
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            60.528,
+            95.681
+          ],
+          "end": [
+            60.528,
+            95.075
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            60.528,
+            92.449
+          ],
+          "end": [
+            60.528,
+            91.438
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            60.528,
+            90.226
+          ],
+          "end": [
+            60.528,
+            89.62
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            82.152,
+            74.507
+          ],
+          "end": [
+            81.849,
+            73.986
+          ],
+          "points": 5
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            60.754,
+            85.969
+          ],
+          "end": [
+            60.329,
+            86.394
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "SEL",
+      "segments": 34,
+      "sampled": 404,
+      "referenced": 347,
+      "coverage": 0.8589,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            77.979,
+            67.048
+          ],
+          "end": [
+            78.336,
+            66.691
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            69.964,
+            75.674
+          ],
+          "end": [
+            51.373,
+            102.5
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            86.647,
+            59.323
+          ],
+          "end": [
+            86.32,
+            59.65
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            51.373,
+            102.5
+          ],
+          "end": [
+            51.581,
+            102.5
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            51.179,
+            101.999
+          ],
+          "end": [
+            51.373,
+            102.192
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            78.336,
+            66.691
+          ],
+          "end": [
+            78.379,
+            66.691
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            78.379,
+            66.691
+          ],
+          "end": [
+            78.814,
+            66.256
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            69.358,
+            75.674
+          ],
+          "end": [
+            68.922,
+            76.11
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            84.888,
+            61.081
+          ],
+          "end": [
+            86.32,
+            59.65
+          ],
+          "points": 11
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            57.875,
+            94.671
+          ],
+          "end": [
+            57.875,
+            95.303
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            58.653,
+            88.585
+          ],
+          "end": [
+            58.653,
+            89.659
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            57.875,
+            95.303
+          ],
+          "end": [
+            57.732,
+            95.445
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            52.888,
+            100.289
+          ],
+          "end": [
+            52.461,
+            100.716
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            51.606,
+            101.571
+          ],
+          "end": [
+            51.179,
+            101.999
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "SELECT",
+      "segments": 5,
+      "sampled": 97,
+      "referenced": 55,
+      "coverage": 0.567,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            41.5,
+            119.0
+          ],
+          "end": [
+            42.512,
+            119.0
+          ],
+          "points": 6
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            44.738,
+            119.0
+          ],
+          "end": [
+            38.262,
+            119.0
+          ],
+          "points": 12
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            40.488,
+            119.0
+          ],
+          "end": [
+            36.238,
+            119.0
+          ],
+          "points": 12
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            34.012,
+            119.0
+          ],
+          "end": [
+            33.0,
+            117.973
+          ],
+          "points": 12
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "STROBE",
+      "segments": 7,
+      "sampled": 166,
+      "referenced": 150,
+      "coverage": 0.9036,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.951,
+            91.341
+          ],
+          "end": [
+            79.521,
+            91.771
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            70.5,
+            101.442
+          ],
+          "end": [
+            70.93,
+            100.363
+          ],
+          "points": 8
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            79.092,
+            92.201
+          ],
+          "end": [
+            79.521,
+            91.771
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "STZ",
+      "segments": 4,
+      "sampled": 74,
+      "referenced": 66,
+      "coverage": 0.8919,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.43,
+            117.697
+          ],
+          "end": [
+            79.43,
+            117.283
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            78.16,
+            120.0
+          ],
+          "end": [
+            78.795,
+            119.365
+          ],
+          "points": 5
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "SWCLK",
+      "segments": 5,
+      "sampled": 112,
+      "referenced": 94,
+      "coverage": 0.8393,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            81.205,
+            44.683
+          ],
+          "end": [
+            82.256,
+            44.247
+          ],
+          "points": 8
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            87.376,
+            34.249
+          ],
+          "end": [
+            87.518,
+            34.107
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            90.781,
+            30.844
+          ],
+          "end": [
+            90.923,
+            30.702
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            91.916,
+            29.709
+          ],
+          "end": [
+            92.625,
+            29.0
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "SWDIO",
+      "segments": 11,
+      "sampled": 131,
+      "referenced": 100,
+      "coverage": 0.7634,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            81.277,
+            48.598
+          ],
+          "end": [
+            81.792,
+            48.5
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            81.277,
+            48.598
+          ],
+          "end": [
+            80.613,
+            47.099
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            80.591,
+            47.911
+          ],
+          "end": [
+            80.591,
+            47.121
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            82.332,
+            34.168
+          ],
+          "end": [
+            82.475,
+            34.025
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            85.634,
+            30.866
+          ],
+          "end": [
+            85.777,
+            30.723
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            86.782,
+            29.718
+          ],
+          "end": [
+            80.613,
+            46.668
+          ],
+          "points": 11
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX0",
+      "segments": 13,
+      "sampled": 368,
+      "referenced": 346,
+      "coverage": 0.9402,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            105.478,
+            94.5
+          ],
+          "end": [
+            104.654,
+            94.5
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            104.835,
+            94.5
+          ],
+          "end": [
+            104.835,
+            94.233
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            104.835,
+            94.233
+          ],
+          "end": [
+            105.064,
+            94.004
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            83.668,
+            45.422
+          ],
+          "end": [
+            83.668,
+            45.921
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            104.835,
+            94.5
+          ],
+          "end": [
+            104.835,
+            94.5
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            83.668,
+            45.422
+          ],
+          "end": [
+            83.668,
+            45.422
+          ],
+          "points": 1
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            105.518,
+            93.551
+          ],
+          "end": [
+            83.668,
+            46.528
+          ],
+          "points": 8
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX1",
+      "segments": 13,
+      "sampled": 326,
+      "referenced": 303,
+      "coverage": 0.9294,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            105.273,
+            91.426
+          ],
+          "end": [
+            105.273,
+            91.432
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            105.684,
+            91.875
+          ],
+          "end": [
+            104.86,
+            91.875
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            80.31,
+            49.783
+          ],
+          "end": [
+            80.748,
+            50.221
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            104.824,
+            91.875
+          ],
+          "end": [
+            105.273,
+            91.426
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            104.824,
+            91.875
+          ],
+          "end": [
+            80.89,
+            50.735
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            105.611,
+            91.094
+          ],
+          "end": [
+            105.273,
+            91.432
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX10",
+      "segments": 14,
+      "sampled": 187,
+      "referenced": 165,
+      "coverage": 0.8824,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            81.494,
+            59.264
+          ],
+          "end": [
+            81.494,
+            59.264
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            81.716,
+            59.733
+          ],
+          "end": [
+            81.494,
+            59.264
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            72.12,
+            79.413
+          ],
+          "end": [
+            72.577,
+            78.955
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            81.29,
+            60.159
+          ],
+          "end": [
+            73.034,
+            78.498
+          ],
+          "points": 8
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            73.339,
+            74.564
+          ],
+          "end": [
+            73.339,
+            73.757
+          ],
+          "points": 5
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX11",
+      "segments": 10,
+      "sampled": 186,
+      "referenced": 166,
+      "coverage": 0.8925,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            77.61,
+            59.235
+          ],
+          "end": [
+            78.041,
+            58.804
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            70.982,
+            80.061
+          ],
+          "end": [
+            70.982,
+            79.445
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            71.675,
+            76.116
+          ],
+          "end": [
+            71.675,
+            75.306
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            70.982,
+            79.445
+          ],
+          "end": [
+            71.328,
+            79.098
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            77.176,
+            59.669
+          ],
+          "end": [
+            77.61,
+            59.235
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX2",
+      "segments": 11,
+      "sampled": 359,
+      "referenced": 359,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "TX3",
+      "segments": 10,
+      "sampled": 294,
+      "referenced": 275,
+      "coverage": 0.9354,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            104.824,
+            86.75
+          ],
+          "end": [
+            105.451,
+            86.75
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            104.806,
+            86.558
+          ],
+          "end": [
+            79.286,
+            49.98
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            105.123,
+            85.641
+          ],
+          "end": [
+            80.14,
+            50.834
+          ],
+          "points": 8
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX4",
+      "segments": 17,
+      "sampled": 264,
+      "referenced": 248,
+      "coverage": 0.9394,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            89.521,
+            82.907
+          ],
+          "end": [
+            89.521,
+            83.136
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            78.438,
+            50.505
+          ],
+          "end": [
+            77.991,
+            50.058
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            89.521,
+            83.136
+          ],
+          "end": [
+            89.698,
+            83.312
+          ],
+          "points": 2
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            78.438,
+            50.505
+          ],
+          "end": [
+            77.994,
+            50.95
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            89.087,
+            82.473
+          ],
+          "end": [
+            89.521,
+            82.907
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX5",
+      "segments": 17,
+      "sampled": 277,
+      "referenced": 239,
+      "coverage": 0.8628,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            89.875,
+            86.166
+          ],
+          "end": [
+            90.298,
+            85.743
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            89.875,
+            86.166
+          ],
+          "end": [
+            89.875,
+            86.166
+          ],
+          "points": 1
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            78.093,
+            51.608
+          ],
+          "end": [
+            78.542,
+            52.057
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            87.756,
+            72.983
+          ],
+          "end": [
+            87.756,
+            74.987
+          ],
+          "points": 11
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            90.298,
+            85.142
+          ],
+          "end": [
+            90.298,
+            85.743
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            87.862,
+            62.055
+          ],
+          "end": [
+            87.862,
+            63.858
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            78.542,
+            52.057
+          ],
+          "end": [
+            78.974,
+            52.489
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            87.756,
+            74.987
+          ],
+          "end": [
+            87.756,
+            74.987
+          ],
+          "points": 1
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX6",
+      "segments": 17,
+      "sampled": 296,
+      "referenced": 257,
+      "coverage": 0.8682,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.5,
+            48.474
+          ],
+          "end": [
+            75.5,
+            48.268
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            75.499,
+            48.475
+          ],
+          "end": [
+            75.499,
+            48.475
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            89.875,
+            88.917
+          ],
+          "end": [
+            75.671,
+            49.197
+          ],
+          "points": 9
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            76.415,
+            49.941
+          ],
+          "end": [
+            77.755,
+            51.281
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            77.755,
+            51.281
+          ],
+          "end": [
+            78.574,
+            51.281
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            90.314,
+            73.666
+          ],
+          "end": [
+            90.314,
+            74.503
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            90.325,
+            87.994
+          ],
+          "end": [
+            89.875,
+            88.444
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX7",
+      "segments": 16,
+      "sampled": 299,
+      "referenced": 283,
+      "coverage": 0.9465,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            87.066,
+            62.92
+          ],
+          "end": [
+            87.074,
+            63.525
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            76.095,
+            51.95
+          ],
+          "end": [
+            76.544,
+            52.399
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            87.066,
+            62.92
+          ],
+          "end": [
+            86.639,
+            62.494
+          ],
+          "points": 4
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            76.971,
+            52.826
+          ],
+          "end": [
+            76.544,
+            52.399
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX8",
+      "segments": 16,
+      "sampled": 197,
+      "referenced": 162,
+      "coverage": 0.8223,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.056,
+            81.819
+          ],
+          "end": [
+            79.357,
+            81.518
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            76.899,
+            86.782
+          ],
+          "end": [
+            77.081,
+            86.6
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            76.846,
+            82.977
+          ],
+          "end": [
+            77.477,
+            82.977
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            77.081,
+            86.6
+          ],
+          "end": [
+            77.081,
+            86.192
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            85.002,
+            75.534
+          ],
+          "end": [
+            84.989,
+            74.924
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.357,
+            81.518
+          ],
+          "end": [
+            79.357,
+            81.259
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            76.899,
+            86.782
+          ],
+          "end": [
+            76.846,
+            86.312
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            76.846,
+            83.602
+          ],
+          "end": [
+            79.781,
+            80.829
+          ],
+          "points": 8
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            84.579,
+            75.964
+          ],
+          "end": [
+            85.002,
+            75.534
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "TX9",
+      "segments": 10,
+      "sampled": 198,
+      "referenced": 182,
+      "coverage": 0.9192,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.267,
+            83.771
+          ],
+          "end": [
+            78.643,
+            83.771
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            85.826,
+            76.581
+          ],
+          "end": [
+            85.853,
+            77.185
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            85.853,
+            77.185
+          ],
+          "end": [
+            85.423,
+            77.615
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            79.697,
+            83.341
+          ],
+          "end": [
+            79.267,
+            83.771
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "UART_RX",
+      "segments": 12,
+      "sampled": 293,
+      "referenced": 236,
+      "coverage": 0.8055,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            70.275,
+            57.522
+          ],
+          "end": [
+            69.845,
+            57.952
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            77.918,
+            42.526
+          ],
+          "end": [
+            106.39,
+            29.735
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            74.382,
+            53.416
+          ],
+          "end": [
+            72.824,
+            54.973
+          ],
+          "points": 12
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            71.125,
+            56.672
+          ],
+          "end": [
+            74.382,
+            53.416
+          ],
+          "points": 9
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            74.382,
+            47.492
+          ],
+          "end": [
+            74.382,
+            48.309
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            74.382,
+            50.963
+          ],
+          "end": [
+            77.02,
+            43.424
+          ],
+          "points": 17
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "UART_TX",
+      "segments": 16,
+      "sampled": 280,
+      "referenced": 232,
+      "coverage": 0.8286,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            67.375,
+            59.25
+          ],
+          "end": [
+            82.184,
+            45.575
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            93.807,
+            39.693
+          ],
+          "end": [
+            93.95,
+            39.55
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            102.647,
+            30.853
+          ],
+          "end": [
+            102.647,
+            30.853
+          ],
+          "points": 1
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            103.787,
+            29.713
+          ],
+          "end": [
+            70.719,
+            54.983
+          ],
+          "points": 8
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            70.719,
+            54.983
+          ],
+          "end": [
+            69.639,
+            54.982
+          ],
+          "points": 14
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            70.719,
+            54.982
+          ],
+          "end": [
+            67.375,
+            59.15
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            68.019,
+            55.305
+          ],
+          "end": [
+            68.341,
+            54.982
+          ],
+          "points": 3
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            81.322,
+            46.437
+          ],
+          "end": [
+            71.721,
+            54.597
+          ],
+          "points": 8
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "UDN",
+      "segments": 2,
+      "sampled": 39,
+      "referenced": 33,
+      "coverage": 0.8462,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.729,
+            95.479
+          ],
+          "end": [
+            29.0,
+            94.75
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "UDV",
+      "segments": 2,
+      "sampled": 46,
+      "referenced": 40,
+      "coverage": 0.8696,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.712,
+            97.962
+          ],
+          "end": [
+            29.0,
+            97.25
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "URV",
+      "segments": 6,
+      "sampled": 104,
+      "referenced": 94,
+      "coverage": 0.9038,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            68.0,
+            120.0
+          ],
+          "end": [
+            68.953,
+            119.047
+          ],
+          "points": 7
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            69.27,
+            117.697
+          ],
+          "end": [
+            69.27,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "URZ",
+      "segments": 6,
+      "sampled": 93,
+      "referenced": 85,
+      "coverage": 0.914,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            74.35,
+            117.697
+          ],
+          "end": [
+            74.35,
+            117.283
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            73.08,
+            120.0
+          ],
+          "end": [
+            73.715,
+            119.365
+          ],
+          "points": 5
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "USB_DM",
+      "segments": 3,
+      "sampled": 31,
+      "referenced": 31,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "USB_DP",
+      "segments": 3,
+      "sampled": 31,
+      "referenced": 31,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "USZ",
+      "segments": 6,
+      "sampled": 106,
+      "referenced": 98,
+      "coverage": 0.9245,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            70.54,
+            120.0
+          ],
+          "end": [
+            71.175,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            71.81,
+            117.697
+          ],
+          "end": [
+            71.81,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "UVS",
+      "segments": 2,
+      "sampled": 33,
+      "referenced": 27,
+      "coverage": 0.8182,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            30.034,
+            92.25
+          ],
+          "end": [
+            29.0,
+            92.25
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD0",
+      "segments": 4,
+      "sampled": 65,
+      "referenced": 57,
+      "coverage": 0.8769,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            83.24,
+            120.0
+          ],
+          "end": [
+            83.875,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            84.51,
+            117.697
+          ],
+          "end": [
+            84.51,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD1",
+      "segments": 4,
+      "sampled": 66,
+      "referenced": 58,
+      "coverage": 0.8788,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            85.78,
+            120.0
+          ],
+          "end": [
+            86.415,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            87.05,
+            117.697
+          ],
+          "end": [
+            87.05,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD2",
+      "segments": 4,
+      "sampled": 70,
+      "referenced": 62,
+      "coverage": 0.8857,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            88.32,
+            120.0
+          ],
+          "end": [
+            88.955,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            89.59,
+            117.697
+          ],
+          "end": [
+            89.59,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD3",
+      "segments": 4,
+      "sampled": 75,
+      "referenced": 67,
+      "coverage": 0.8933,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            90.86,
+            120.0
+          ],
+          "end": [
+            91.495,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            92.13,
+            117.697
+          ],
+          "end": [
+            92.13,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD4",
+      "segments": 6,
+      "sampled": 84,
+      "referenced": 76,
+      "coverage": 0.9048,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            93.4,
+            120.0
+          ],
+          "end": [
+            94.035,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            94.67,
+            117.697
+          ],
+          "end": [
+            94.67,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD5",
+      "segments": 6,
+      "sampled": 95,
+      "referenced": 87,
+      "coverage": 0.9158,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            95.94,
+            120.0
+          ],
+          "end": [
+            96.575,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            97.21,
+            117.697
+          ],
+          "end": [
+            97.21,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD6",
+      "segments": 6,
+      "sampled": 109,
+      "referenced": 101,
+      "coverage": 0.9266,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            98.48,
+            120.0
+          ],
+          "end": [
+            99.115,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            99.75,
+            117.697
+          ],
+          "end": [
+            99.75,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WD7",
+      "segments": 6,
+      "sampled": 119,
+      "referenced": 111,
+      "coverage": 0.9328,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            101.02,
+            120.0
+          ],
+          "end": [
+            101.655,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            102.29,
+            117.697
+          ],
+          "end": [
+            102.29,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WDP",
+      "segments": 4,
+      "sampled": 70,
+      "referenced": 62,
+      "coverage": 0.8857,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            80.7,
+            120.0
+          ],
+          "end": [
+            81.335,
+            119.365
+          ],
+          "points": 5
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            81.97,
+            117.697
+          ],
+          "end": [
+            81.97,
+            117.283
+          ],
+          "points": 3
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WEN",
+      "segments": 14,
+      "sampled": 147,
+      "referenced": 131,
+      "coverage": 0.8912,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            63.465,
+            84.678
+          ],
+          "end": [
+            63.787,
+            84.357
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            76.51,
+            77.279
+          ],
+          "end": [
+            76.862,
+            76.928
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            63.787,
+            84.357
+          ],
+          "end": [
+            63.787,
+            84.215
+          ],
+          "points": 2
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            64.407,
+            84.215
+          ],
+          "end": [
+            76.086,
+            77.704
+          ],
+          "points": 8
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WOFF",
+      "segments": 19,
+      "sampled": 309,
+      "referenced": 243,
+      "coverage": 0.7864,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            77.655,
+            87.252
+          ],
+          "end": [
+            77.966,
+            86.941
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            78.28,
+            86.628
+          ],
+          "end": [
+            77.966,
+            86.941
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            103.625,
+            96.016
+          ],
+          "end": [
+            103.625,
+            96.548
+          ],
+          "points": 3
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            92.341,
+            94.5
+          ],
+          "end": [
+            92.329,
+            94.488
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            92.341,
+            94.5
+          ],
+          "end": [
+            92.951,
+            94.5
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            63.629,
+            87.389
+          ],
+          "end": [
+            63.629,
+            87.461
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            63.29,
+            87.05
+          ],
+          "end": [
+            63.629,
+            87.461
+          ],
+          "points": 5
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            91.721,
+            94.488
+          ],
+          "end": [
+            78.455,
+            86.941
+          ],
+          "points": 7
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            77.966,
+            86.941
+          ],
+          "end": [
+            77.631,
+            87.277
+          ],
+          "points": 3
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            71.445,
+            87.612
+          ],
+          "end": [
+            70.436,
+            87.612
+          ],
+          "points": 6
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            69.024,
+            87.612
+          ],
+          "end": [
+            67.209,
+            87.612
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            65.595,
+            87.612
+          ],
+          "end": [
+            63.78,
+            87.612
+          ],
+          "points": 10
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            103.184,
+            96.107
+          ],
+          "end": [
+            103.625,
+            96.548
+          ],
+          "points": 4
+        },
+        {
+          "layer": "B.Cu",
+          "start": [
+            92.329,
+            94.488
+          ],
+          "end": [
+            92.931,
+            94.488
+          ],
+          "points": 4
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WP",
+      "segments": 6,
+      "sampled": 60,
+      "referenced": 54,
+      "coverage": 0.9,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            29.0,
+            84.625
+          ],
+          "end": [
+            30.062,
+            84.625
+          ],
+          "points": 6
+        }
+      ],
+      "continuous": false
+    },
+    {
+      "net": "WRITE_REQ",
+      "segments": 15,
+      "sampled": 103,
+      "referenced": 103,
+      "coverage": 1.0,
+      "gap_runs": [],
+      "continuous": true
+    },
+    {
+      "net": "WSTB",
+      "segments": 15,
+      "sampled": 186,
+      "referenced": 169,
+      "coverage": 0.9086,
+      "gap_runs": [
+        {
+          "layer": "F.Cu",
+          "start": [
+            86.367,
+            71.084
+          ],
+          "end": [
+            86.381,
+            71.689
+          ],
+          "points": 4
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.955,
+            79.479
+          ],
+          "end": [
+            79.842,
+            79.591
+          ],
+          "points": 2
+        },
+        {
+          "layer": "F.Cu",
+          "start": [
+            79.955,
+            79.015
+          ],
+          "end": [
+            79.955,
+            79.479
+          ],
+          "points": 3
+        },
+        {
+          "layer": "In2.Cu",
+          "start": [
+            85.955,
+            72.115
+          ],
+          "end": [
+            79.842,
+            78.986
+          ],
+          "points": 8
+        }
+      ],
+      "continuous": false
+    }
+  ],
+  "worst": {
+    "net": "/05  Блокировки команд/NR",
+    "segments": 8,
+    "sampled": 72,
+    "referenced": 33,
+    "coverage": 0.4583,
+    "gap_runs": [
+      {
+        "layer": "F.Cu",
+        "start": [
+          60.198,
+          87.454
+        ],
+        "end": [
+          59.768,
+          87.024
+        ],
+        "points": 4
+      },
+      {
+        "layer": "F.Cu",
+        "start": [
+          63.583,
+          92.755
+        ],
+        "end": [
+          63.583,
+          92.114
+        ],
+        "points": 4
+      },
+      {
+        "layer": "B.Cu",
+        "start": [
+          63.583,
+          90.839
+        ],
+        "end": [
+          63.583,
+          90.839
+        ],
+        "points": 31
+      }
+    ],
+    "continuous": false
+  },
+  "geometry_source": "fill",
+  "stale_fill": false,
+  "all_continuous": false,
+  "not_checked": [],
+  "warnings": []
+}
